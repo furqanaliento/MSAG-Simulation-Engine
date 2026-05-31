@@ -1,0 +1,70 @@
+{
+  "biosphere_database_metadata": {
+    "version": "1.0.0",
+    "framework": "Multi-Spectral Astrobiological Grid (MSAG)",
+    "last_updated": "2026-05",
+    "classification_type": "Environmental-Functional Parametric Matrix"
+  },
+  "functional_profiles": [
+    {
+      "profile_id": "EP-001-RAD",
+      "historical_taxonomic_analogue": "Deinococcus radiodurans",
+      "functional_vectors": {
+        "physical_envelopes": {
+          "temperature_limits_kelvin": { "min": 258.15, "max": 318.15, "optimal": 303.15 },
+          "pressure_limits_pascal": { "min": 1000, "max": 40000000 },
+          "radiation_flux_tolerance": { "ionizing_gamma_gray": 5000, "uv_flux_wm2": 120 }
+        },
+        "resource_acquisition_mechanics": {
+          "metabolic_classification": "chemoorganoheterotroph",
+          "primary_electron_donor": "organic_substrates",
+          "primary_electron_acceptor": "O2",
+          "carbon_capture_strategy": "heterotrophic_assimilation"
+        },
+        "kinetic_instability_tolerance": {
+          "desiccation_survival_epochs_days": 180,
+          "osmotic_pressure_tolerance_pascal": 5000000
+        },
+        "temporal_behavioral_profiles": {
+          "dormancy_state": "metabolic_arrest",
+          "recovery_latency_hours": 4,
+          "primary_survival_mechanism": "recurrent_double_strand_break_repair"
+        },
+        "environmental_modification_capacity": {
+          "biofilm_matrix_precipitation": true,
+          "volatile_gaseous_outputs": ["CO2", "H2O"]
+        }
+      }
+    },
+    {
+      "profile_id": "EP-002-THERM",
+      "historical_taxonomic_analogue": "Methanocaldococcus jannaschii",
+      "functional_vectors": {
+        "physical_envelopes": {
+          "temperature_limits_kelvin": { "min": 323.15, "max": 367.15, "optimal": 358.15 },
+          "pressure_limits_pascal": { "min": 200000, "max": 25000000 },
+          "radiation_flux_tolerance": { "ionizing_gamma_gray": 100, "uv_flux_wm2": 5 }
+        },
+        "resource_acquisition_mechanics": {
+          "metabolic_classification": "chemolithoautotroph",
+          "primary_electron_donor": "H2",
+          "primary_electron_acceptor": "CO2",
+          "carbon_capture_strategy": "reductive_acetyl_coa_pathway"
+        },
+        "kinetic_instability_tolerance": {
+          "desiccation_survival_epochs_days": 0,
+          "osmotic_pressure_tolerance_pascal": 12000000
+        },
+        "temporal_behavioral_profiles": {
+          "dormancy_state": "none",
+          "recovery_latency_hours": 0,
+          "primary_survival_mechanism": "heat_stable_enzymatic_matrices"
+        },
+        "environmental_modification_capacity": {
+          "biofilm_matrix_precipitation": false,
+          "volatile_gaseous_outputs": ["CH4", "H2O"]
+        }
+      }
+    }
+  ]
+}
